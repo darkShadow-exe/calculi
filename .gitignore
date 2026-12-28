@@ -1,0 +1,5 @@
+.env
+ai.env
+.venv/
+__pycache__/
+documentation/
