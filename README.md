@@ -2,7 +2,7 @@
 
 Type mathematical symbols in any Linux app with a hotkey. Press Ctrl+Alt+Shift+I and ∫ appears in whatever window you're using.
 
-**[Watch the video demo](https://go.krishk.xyz/csp)**
+**[Watch the video demo](https://go.krishk.xyz/csp-vid)**
 
 ![Symbols typed into a text editor, with a profile notification above it](screenshots/typing.png)
 
