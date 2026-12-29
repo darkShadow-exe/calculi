@@ -1,3 +1,5 @@
+<img src="screenshots/logo.svg" alt="Calculi logo" width="96">
+
 # Calculi
 
 Type mathematical symbols in any Linux app with a hotkey. Press Ctrl+Alt+Shift+I and ∫ appears in whatever window you're using.

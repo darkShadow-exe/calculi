@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Calculi">
+  <rect width="100" height="100" rx="21" fill="#00314A"/>
+  <rect x="8" y="4" width="84" height="80" rx="15" fill="#00496B"/>
+  <path d="M63 22C61.5 14.5 52.4 13.6 51.5 25L48.5 63C47.6 74.4 38.5 73.5 37 66" fill="none" stroke="#FFFFFF" stroke-width="7.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
