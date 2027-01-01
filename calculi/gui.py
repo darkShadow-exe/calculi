@@ -153,6 +153,7 @@ class App(tk.Tk):
         name = name or self.profile_var.get()
         try:
             db.set_active_profile(name)
+            self.profile_var.set(name)
             self._refresh()
             n = signal_daemons()
             toast(f"profile: {name}")
